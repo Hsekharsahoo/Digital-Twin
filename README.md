@@ -1,10 +1,3 @@
----
-title: twin
-app_file: app.py
-sdk: gradio
-sdk_version: 6.14.0
----
-
 # Digital Twin
 
 An interactive AI digital twin chat application built with Gradio and Gemini. It answers questions about Himanshu's background, skills, and experience using his LinkedIn profile and personal summary, and sends real-time Pushover notifications for contact requests or unanswered questions.
